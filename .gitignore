@@ -9,3 +9,7 @@
 !.zshrc.bak
 !README.md
 !agnoster.zsh-theme
+!.config/
+.config/*
+!.config/ghostty/
+!.config/ghostty/**

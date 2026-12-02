@@ -1,0 +1,82 @@
+# Ghostty config matched to the "Alfredo" iTerm2 profile on
+# Alfredos Mac Mini (~/Library/Preferences/com.googlecode.iterm2.plist,
+# last updated 2026-11-30). No PrefsCustomFolder or Dynamic Profiles.
+# Colors are the in-use profile values (Solarized Custom, with a pink
+# cursor and selection). Not added to the dotfiles repo.
+
+# Font — iTerm: Menlo-Regular 15, plus "Draw Powerline Glyphs".
+# Menlo is a macOS system font. Ghostty falls back to its built-in
+# Nerd Font symbols for agnoster / Powerline separators, so no extra
+# font install is needed.
+font-family = Menlo
+font-size = 15
+
+# Colors (iTerm float RGB converted with round(c * 255))
+background = #001e27
+foreground = #708284
+selection-background = #db5494
+selection-foreground = #819090
+cursor-color = #d13a82
+cursor-text = #002831
+
+# iTerm "Bold Color" plus "Draw bold text in bright colors"
+bold-color = #819090
+
+palette = 0=#002831
+palette = 1=#d11c24
+palette = 2=#738a05
+palette = 3=#a57706
+palette = 4=#2176c7
+palette = 5=#c61c6f
+palette = 6=#259286
+palette = 7=#eae3cb
+palette = 8=#001e27
+palette = 9=#bd3613
+palette = 10=#475b62
+palette = 11=#536870
+palette = 12=#708284
+palette = 13=#5956ba
+palette = 14=#819090
+palette = 15=#fcf4dc
+
+# Cursor — iTerm had no Cursor Type key (defaults to block); blink off
+cursor-style = block
+cursor-style-blink = false
+
+# Window — 142 cols x 50 rows, no transparency or blur
+window-width = 142
+window-height = 50
+window-padding-x = 2
+window-padding-y = 2
+background-opacity = 1
+background-blur = false
+
+# Working directory — iTerm "Custom Directory: No" starts at home.
+# New windows/tabs follow that; splits still inherit the current pane.
+working-directory = home
+window-inherit-working-directory = false
+tab-inherit-working-directory = false
+split-inherit-working-directory = true
+
+# Scrollback — iTerm "Unlimited Scrollback". Ghostty lines are unlimited
+# already; raise the byte cap so history is not cut at the 50MB default.
+scrollback-limit-lines = unlimited
+scrollback-limit-bytes = 200000000
+
+# Option key — iTerm "Option Key Sends: Normal" (not Esc+/Meta).
+# On a U.S. layout Ghostty would otherwise treat Option as Alt.
+# Option+Left/Right still send word-jumps (those chords produce no
+# character, so they stay Alt). Cmd+Left/Right and Cmd+Backspace are
+# already Ghostty defaults (Ctrl-A / Ctrl-E / Ctrl-U).
+macos-option-as-alt = false
+keybind = alt+backspace=esc:\x7f
+
+# Bell — iTerm: sound on, visual bell on, no flashing-bell checkbox.
+# "system" plays the macOS alert sound; "border" is the closest visual.
+# No exact equivalent of iTerm's full-window flash.
+bell-features = system,attention,border,no-title,no-audio
+
+# iTerm "Prompt Before Closing" was off
+confirm-close-surface = false
+
+# No iTerm hotkey window was configured, so quick-terminal is left default.
