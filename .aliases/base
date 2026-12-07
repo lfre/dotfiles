@@ -230,3 +230,7 @@ alias py="python3"
 # PHP
 alias php="php -dzend_extension=/usr/local/opt/php71-xdebug/xdebug.so"
 alias phpunit="php $(which phpunit)"
+
+# Grok Build: plain `grok` uses the default ~/.grok sign-in (work account on the SA Mac).
+# `grok-me` keeps a separate personal sign-in, for when the work account runs out of tokens.
+alias grok-me='GROK_HOME=$HOME/.grok-personal grok --leader-socket $HOME/.grok/leader-personal.sock'
